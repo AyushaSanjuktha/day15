@@ -1,0 +1,17 @@
+[project]
+name = "ai-project-skeleton"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AyushaSanjuktha", email = "ayushasanjuktha@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+ai-project-skeleton = "ai_project_skeleton:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

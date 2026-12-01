@@ -1,0 +1,18 @@
+Company Internal Notes – MCP Usage
+
+Our company is exploring Model Context Protocol (MCP) to improve AI application development.
+
+Possible use cases:
+
+1. Connect AI assistants to internal company documents.
+2. Allow AI agents to interact with databases.
+3. Connect AI tools with GitHub repositories.
+4. Automate repetitive software development tasks.
+5. Improve access to company knowledge through AI assistants.
+
+Expected benefits:
+
+- Reduce custom integrations.
+- Improve developer productivity.
+- Provide a standard way to connect AI tools.
+- Make internal information easier to access.
